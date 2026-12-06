@@ -1,0 +1,757 @@
+SOP: Sponsorship Growth Center Dashboard
+Standard Operating Procedure | Version 1.0 | Challenge B (Sponsorship Growth), RISA Growth APM Assignment
+1. Purpose
+This SOP explains how the sponsorship team uses the Growth Center dashboard to run, monitor and optimize the festival sponsorship campaign. It makes sure everyone records data the same way, reviews performance on a fixed rhythm, and turns insights into scale, change or stop decisions and tracked actions.
+The dashboard exists to answer one question every week: will we collect our target sponsorship cash before the festival, and if not, what do we change this week?
+2. Scope
+This SOP covers:
+• Recording and updating prospects, deals, payments, campaigns and tasks.
+• The weekly review and decision process.
+• Use of the embedded AI copilot.
+• Data quality, change control and escalation.
+It does not cover how to write proposals or pitch sponsors. Those belong in the outreach playbook.
+3. Roles and responsibilities
+Role
+Responsibilities
+Sponsorship Lead (primary user)
+Owns the cash target. Runs the weekly review. Makes scale/change/stop calls. Approves AI-suggested tasks.
+Festival Convenor / Finance Lead
+Reviews projected collectible cash. Releases budget commitments based on cash collected, not signed value. Verifies payments received.
+Outreach Members
+Update their own prospects, deals and tasks daily. Complete assigned action items by the deadline.
+Data Owner (can be the Lead)
+Checks data quality weekly. Keeps the original dataset untouched and available for testing.
+4. Definitions
+Stage changes must follow these definitions. A deal moves forward only when the evidence exists.
+Stage
+Definition
+Evidence required
+Prospect
+Sponsor identified and fits the selection criteria
+Contact name and category logged
+Conversation
+Two-way contact has happened (reply, call or meeting)
+Date and summary of the interaction
+Proposal
+A tailored proposal or deck has been sent
+Proposal sent date and quoted amount
+Signed
+Written commitment such as an agreement, LOI or confirmation email
+Document or email reference, committed amount
+Cash collected
+Money has been received in the festival account
+Payment date and reference
+Collectible cash is the signed value expected to actually be paid, adjusted for payment risk and timing. The dashboard projects this separately from signed value.
+5. Cadence
+When
+Who
+What
+Time
+Daily
+Every outreach member
+Update deal stages, log interactions, close completed tasks
+10 min
+Weekly (fixed day)
+Lead and team
+Weekly review and decisions (Section 7)
+30 min
+Weekly
+Data Owner
+Data quality check (Section 9)
+15 min
+Biweekly
+Lead and Convenor
+Cash forecast and budget alignment
+20 min
+6. Daily procedure for outreach members
+1.  Open the Deals and Tasks views and filter to your name.
+2.  Update the stage of every deal you touched, with the evidence fields filled in.
+3.  Log the next action for each active deal with an owner and a deadline.
+4.  Mark finished tasks as done. Do not leave completed work open, because stale tasks distort the bottleneck analysis.
+5.  If a deal is lost, set the status to Lost and pick a reason (budget, timing, no response, competitor, brand fit). Never delete it.
+6.  Check for overdue tasks in your name and fix them or flag them to the Lead.
+All changes save to the database and update the funnel, projections and campaign metrics automatically. If a number does not change after your edit, refresh once and report it using Section 11.
+7. Weekly review procedure (Sponsorship Lead)
+Step 1. Check the headline. Open the top bar. Note cash collected, signed value, projected collectible cash vs. base case and stretch target, the gap, and days to the festival.
+Step 2. Find the bottleneck. Open the Funnel view. Compare each stage's conversion with plan. The stage with the largest shortfall against plan is this week's bottleneck.
+Step 3. Diagnose by campaign and segment. Open the Campaign table. For each campaign, check conversion at each stage, average deal size, days to close, spend and cost per rupee of cash collected. Flags show which are ahead, on track or behind.
+Step 4. Review collections. Open the Deals and Collections view. List signed deals not yet paid, sorted by age. Apply the collection rules in Section 8.
+Step 5. Decide. For each campaign, apply the thresholds in Section 8 and record one decision: Scale, Change or Stop. Write one line of reasoning.
+Step 6. Convert decisions into tasks. Every decision needs at least one task with an owner and a deadline. You can create these manually or ask the AI copilot to propose them (Section 10) and confirm.
+Step 7. Reconcile the target. If projected collectible cash stays below the base case for two consecutive reviews, trigger the recovery plan in Section 8.
+8. Decision rules
+The thresholds below are starting values, set from assumptions. Recalibrate them after the first two weeks of real data and record any change in the change log (Section 12).
+Campaign thresholds (evaluated only after the minimum sample of 25 prospects contacted in that campaign):
+Signal
+Action
+Conversion at or above 120% of plan for two consecutive weeks
+Scale: add outreach hours or budget, replicate the approach in similar segments
+Between 70% and 120% of plan
+Change: adjust one variable only (pitch, offer, channel or target contact), then re-measure
+Below 70% of plan after two full cycles
+Stop: pause spend, reallocate owners and budget to the best performing campaign
+Change only one variable at a time so you can tell which change caused the result.
+Collection rules:
+• Send the invoice or payment details within 3 days of signing.
+• Follow up at day 7 and day 14 after the invoice.
+• Escalate to the Lead at 21 days overdue.
+• Any signed deal still unpaid 30 days before the festival is flagged high risk and removed from the base-case forecast until paid.
+Recovery plan (triggered by two consecutive reviews below base case):
+1.  Move owners and budget from stopped campaigns into the top two performing ones.
+2.  Re-open lost deals tagged "timing" or "no response".
+3.  Offer smaller or in-kind packages to stalled proposals.
+4.  Tell the Convenor to hold discretionary spend until cash arrives.
+9. Data quality checklist (weekly)
+• No deal sits in a stage without its evidence fields.
+• No deal has gone untouched for more than 10 days without a logged next action.
+• Signed value equals the sum of signed deals. Collected cash matches the festival account statement.
+• Every task has an owner and a deadline. No completed work is still open.
+• Campaign spend entries match actual expenses.
+• The original provided dataset remains stored unmodified as a read-only baseline.
+Fix issues the same day. Dashboard decisions are only as good as the data behind them.
+10. Using the AI copilot
+The copilot answers from the live campaign data (metrics, goals, budgets, deals, tasks). It does not replace judgment.
+Good uses:
+• Comparison: "Which campaign has the lowest proposal-to-signed conversion?"
+• Diagnosis: "Why did projected cash drop this week?"
+• Calculation: "What cash do we need from proposals to reach the base case?"
+• Recommendation: "Which campaign should we scale or stop, and why?"
+• Follow-ups: ask for the underlying numbers behind any answer.
+Rules for use:
+1.  Ask specific questions that name a campaign, stage or time period.
+2.  Check the figures the copilot cites against the dashboard tables before acting on a high-stakes decision.
+3.  If the copilot says the data cannot support an answer, treat that as a data gap. Collect the missing data. Do not push it to guess.
+4.  The copilot may propose tasks. Nothing is created until you confirm it. Review owner, deadline and wording before approving.
+5.  Do not paste confidential sponsor contracts or personal contact details into the chat.
+Example workflow: Lead asks "Where are we losing the most potential cash?" The copilot names the weakest funnel stage with figures, the Lead asks a follow-up about which campaign drives it, the copilot recommends a change with reasoning, and the Lead confirms two proposed tasks. The tasks appear in the Tasks view and the weekly review tracks them.
+11. Troubleshooting and escalation
+Problem
+First action
+Escalate to
+A number does not update after an edit
+Refresh, then re-check the edit saved
+Data Owner
+Funnel conversion looks wrong
+Check for missing evidence fields or deals in the wrong stage
+Data Owner, then Lead
+Copilot answer contradicts the dashboard
+Trust the dashboard table, note the question and answer
+Lead
+Payment received but not shown
+Verify with the Finance Lead and log the payment reference
+Finance Lead
+A sponsor asks for terms outside policy
+Do not commit. Log it as a note on the deal
+Lead and Convenor
+12. Change control and testing
+• Keep a change log of every edit to thresholds, targets and campaign definitions: date, what changed, why, and who approved it.
+• Never overwrite the original dataset. Work on a copy so the baseline stays available for testing.
+• To test the system, change a data point (for example reduce a campaign's signed deals) and confirm the funnel, projection, flags and copilot answers all update consistently.
+• Test the copilot with unfamiliar questions, changed data, calculations, and questions the data cannot answer. It should state the limitation rather than guess.
+13. Known limitations
+• Forecast accuracy depends on the conversion, deal size and payment timing assumptions. Treat early projections as ranges.
+• Simulated or placeholder data is marked as such. Sourced facts and assumptions must be kept separate in the data notes.
+• Small samples produce noisy conversion rates. Respect the minimum sample before declaring a Scale or Stop decision.
+• The copilot can only reason from fields that exist in the application. Missing fields mean missing answers.
+14. Review of this SOP
+The Sponsorship Lead reviews this SOP after the first two weeks of live use and again at the midpoint to the festival. Update thresholds, cadence and roles based on what the data shows, and increase the version number with each change.
+Appendix A: Metrics dictionary
+Every metric below is computed automatically from the records in the dashboard database, so an edit to a deal, payment, task or spend entry updates the numbers everywhere. Plan values are illustrative base-case figures taken from Appendix C. Replace them with the figures from your own funnel model and the provided historical dataset.
+A.1 Funnel volume metrics
+Metric
+Definition
+Unit
+Prospects identified
+Sponsors on the target list that meet the selection criteria
+Count
+Prospects contacted
+Prospects with a first outreach logged
+Count
+Conversations
+Prospects with a logged two-way interaction (reply, call or meeting)
+Count
+Proposals sent
+Deals with a tailored proposal and quoted amount logged
+Count
+Deals signed
+Deals with written commitment and committed amount logged
+Count
+Deals paid
+Deals where the full committed amount has been received
+Count
+Deals lost
+Deals closed as lost, with a reason code
+Count
+Open deals
+Deals in Conversation, Proposal or Signed (unpaid)
+Count
+A.2 Conversion metrics
+Calculate conversion on cohorts, meaning the deals that entered a stage in a given period, and follow them forward. Dividing this week's signed deals by this week's proposals mixes different cohorts and misleads because of the sales-cycle lag.
+Rate
+Formula
+Illustrative plan
+Contact to conversation
+Conversations ÷ Prospects contacted
+25%
+Conversation to proposal
+Proposals sent ÷ Conversations
+50%
+Proposal to signed (win rate)
+Deals signed ÷ Proposals sent
+25%
+Signed to cash (collection rate)
+Cash collected ÷ Signed value
+90%
+End-to-end close rate
+Deals signed ÷ Prospects contacted
+3.1%
+Cash yield per prospect
+Cash collected ÷ Prospects contacted
+About ₹2,800
+A.3 Value and forecast metrics
+Metric
+Formula or definition
+Unit
+Pipeline value
+Sum of quoted amounts on open proposals plus expected amounts in open conversations
+₹
+Weighted pipeline
+Sum of (deal value × stage probability) over open deals, using Appendix B
+₹
+Signed value
+Sum of committed amounts on signed deals
+₹
+Cash collected
+Sum of payments received and verified
+₹
+Outstanding receivables
+Signed value minus cash collected, excluding lost or cancelled deals
+₹
+Average deal size
+Signed value ÷ Deals signed (also track the median)
+₹
+Deal concentration
+Largest signed deal ÷ Signed value. Flag above 30%
+%
+Projected collectible cash
+Cash collected plus probability-weighted expected cash (Appendix B)
+₹
+Gap to target
+Target minus Projected collectible cash
+₹
+Required weekly run-rate
+(Target minus Cash collected) ÷ Weeks remaining
+₹ per week
+Coverage ratio
+Weighted pipeline ÷ (Target minus Cash collected minus expected cash from signed unpaid deals)
+Ratio
+A.4 Efficiency metrics
+Metric
+Formula or definition
+Unit
+Spend to date
+Sum of logged campaign expenses
+₹
+Cost per prospect contacted
+Spend ÷ Prospects contacted
+₹
+Cost per signed deal
+Spend ÷ Deals signed
+₹
+Cost per ₹1 collected
+Spend ÷ Cash collected
+₹
+Return multiple
+Cash collected ÷ Spend
+Multiple
+Average sales cycle
+Mean days from first conversation to signing
+Days
+Average days to collect
+Mean days from signing to payment received
+Days
+Stage aging
+Days a deal has sat in its current stage
+Days
+A.5 Execution and data-quality metrics
+Metric
+Formula or definition
+Unit
+Task completion rate
+Tasks completed on or before deadline ÷ Tasks due
+%
+Overdue task share
+Overdue open tasks ÷ All open tasks
+%
+Owner load
+Open tasks per owner
+Count
+Stale deal share
+Open deals with no activity for more than 10 days ÷ Open deals
+%
+Evidence completeness
+Deals with all required evidence fields ÷ Deals at or beyond that stage
+%
+Follow-up SLA adherence
+Invoices followed up by day 7 ÷ Invoices eligible
+%
+Appendix B: Projection model
+B.1 Stage probabilities
+Each open deal carries a probability of eventually turning into cash. The starting values below are derived from the illustrative plan conversions in Appendix A.2 by multiplying the downstream rates.
+Stage
+How it is derived
+Starting probability
+Contacted, no reply
+25% × 50% × 25% × 90%
+2.8%
+Conversation
+50% × 25% × 90%
+11.3%
+Proposal
+25% × 90%
+22.5%
+Signed, unpaid
+Collection rate
+90%
+Paid
+Already received
+100%
+Once at least 20 deals have reached a stage, replace the starting probability with the actual observed cohort conversion for that stage. Record the change in the change log.
+B.2 Projection formula
+Projected collectible cash = Cash collected + Sum over open deals of (deal value × stage probability × on-time factor)
+• On-time factor is 1 if the expected payment date is at least 3 days before the festival, otherwise 0.
+• Any signed deal still unpaid 30 days before the festival has its probability set to 0 in the base forecast until it is paid.
+• Base scenario uses the stage probabilities as they stand.
+• Downside scenario multiplies every open-deal probability by 0.75.
+• Upside scenario multiplies every open-deal probability by 1.2, capped at 100%.
+B.3 Worked example of the projection
+Assume a base target of ₹20,00,000 and the following position mid-campaign. All figures are illustrative.
+Component
+Value
+Probability
+Expected cash
+Cash collected
+₹4,00,000
+100%
+₹4,00,000
+Signed, unpaid
+₹6,00,000
+90%
+₹5,40,000
+Open proposals
+₹14,00,000
+22.5%
+₹3,15,000
+Open conversations
+₹20,00,000
+11.25%
+₹2,25,000
+Contacted, no reply (40 prospects at ₹1,00,000)
+₹40,00,000
+2.8%
+₹1,12,000
+Projected collectible cash
+
+
+₹15,92,000
+• Gap to target = ₹20,00,000 minus ₹15,92,000 = ₹4,08,000.
+• Projected cash as a share of target = 15.92 ÷ 20 = 79.6%, which is Red under Appendix D.
+• Required new cash from the pipeline = ₹20,00,000 minus ₹4,00,000 minus ₹5,40,000 = ₹10,60,000.
+• Weighted pipeline = ₹3,15,000 + ₹2,25,000 + ₹1,12,000 = ₹6,52,000.
+• Coverage ratio = 6.52 ÷ 10.6 = 0.62, which is Red.
+The response is the recovery plan in Section 8, plus a diagnosis of which stage is dragging the weighted pipeline.
+Appendix C: Worked funnel model (illustrative)
+The figures below show how the dashboard's funnel and targets fit together. They are placeholders. Replace each input with your own assumption or with a value derived from the provided historical dataset, and keep a note of which inputs are sourced facts and which are assumptions.
+C.1 Base case and stretch case
+The model works backwards from the cash target to the outreach volume needed.
+Step
+Base case
+Stretch case
+Cash target
+₹20,00,000
+₹30,00,000
+Collection rate
+90%
+93%
+Signed value needed
+₹22.2 lakh
+₹32.3 lakh
+Average deal size
+₹1,00,000
+₹1,20,000
+Deals to sign
+23
+27
+Win rate (proposal to signed)
+25%
+30%
+Proposals needed
+92
+90
+Conversation to proposal
+50%
+55%
+Conversations needed
+184
+164
+Contact to conversation
+25%
+28%
+Prospects to contact
+736
+586
+Modelled signed value
+₹23.0 lakh
+₹32.4 lakh
+Modelled cash collected
+₹20.7 lakh
+₹30.1 lakh
+Planned campaign spend
+₹1,50,000
+₹2,00,000
+Cost per signed deal
+About ₹6,500
+About ₹7,400
+Return multiple
+13.8x
+15.1x
+Reading the model: the stretch case needs fewer prospects, not more. It depends on higher deal sizes and better conversion, which is why the strategy prioritises quality levers such as warm introductions, tailored proposals and tiered packages over raw outreach volume.
+C.2 Capacity check
+• Contacts must be front-loaded. Reaching 736 prospects by the end of week 6 means about 123 first outreaches per week.
+• With 6 outreach members that is about 20 per member per week. If the team is smaller, outreach volume becomes the binding constraint and the base case needs lower-effort channels or a smaller target.
+• Proposals follow conversations by one to two weeks. About 92 proposals across weeks 2 to 7 is roughly 15 per week.
+• Track hours per stage (first outreach, conversation, proposal) so the capacity check uses real effort data rather than guesses.
+C.3 Weekly plan for the base case
+Festival day falls at the end of week 10. Signing must be complete by week 8 so that payments clear in time. Cash lags signing by roughly two to three weeks.
+Week
+Cumulative deals signed
+Cumulative signed value
+Cumulative cash collected
+1
+0
+₹0
+₹0
+2
+1
+₹1.15 lakh
+₹0
+3
+3
+₹3.45 lakh
+₹0.6 lakh
+4
+7
+₹6.9 lakh
+₹1.6 lakh
+5
+12
+₹11.5 lakh
+₹3.6 lakh
+6
+16
+₹16.1 lakh
+₹6.4 lakh
+7
+20
+₹20.2 lakh
+₹9.6 lakh
+8
+23
+₹23.0 lakh
+₹12.8 lakh
+9
+23
+₹23.0 lakh
+₹16.4 lakh
+10
+23
+₹23.0 lakh
+₹20.0 lakh
+The dashboard compares actual cumulative cash against this plan every week. Cumulative cash of 95% or more of plan is Green, as defined in Appendix D.
+Appendix D: Status thresholds (Red, Amber, Green)
+These thresholds drive the colour flags in the dashboard. They are starting values and must be recalibrated after the first two weeks of live data.
+Metric
+Green
+Amber
+Red
+Cumulative cash vs weekly plan
+95% or more
+80% to 95%
+Below 80%
+Projected collectible cash vs target
+95% or more
+85% to 95%
+Below 85%
+Coverage ratio
+1.1 or more
+0.9 to 1.1
+Below 0.9
+Any stage conversion vs plan
+100% or more
+70% to 100%
+Below 70%
+Average days to collect
+14 or fewer
+15 to 21
+More than 21
+Stale deal share
+10% or less
+10% to 20%
+Above 20%
+Overdue task share
+10% or less
+10% to 25%
+Above 25%
+Evidence completeness
+95% or more
+85% to 95%
+Below 85%
+Deal concentration (largest deal)
+30% or less
+30% to 40%
+Above 40%
+Cost per ₹1 collected vs plan
+100% or less of plan
+100% to 130% of plan
+Above 130% of plan
+How flags are used:
+• One Red metric means diagnose and assign an owner in the next weekly review.
+• Two or more Red metrics at the same time means the Lead calls the issue before the weekly review and creates P1 tasks.
+• Amber on the same metric for three weeks in a row is treated as Red.
+Appendix E: Campaign experimentation framework
+Every campaign is a small experiment with a hypothesis, a leading indicator and pre-agreed decision thresholds, so decisions are made on evidence rather than opinion.
+E.1 Campaign card
+For each campaign, record these fields before launch:
+1.  Hypothesis: what we believe and why it should work.
+2.  Target segment: which sponsors, and how many.
+3.  Expected contribution: incremental cash toward the target.
+4.  Budget, owner and timeline.
+5.  Critical variable: the single input that most determines success.
+6.  Biggest risk.
+7.  Leading indicator: the earliest measurable signal.
+8.  Decision thresholds: what triggers Scale, Change or Stop.
+9.  Minimum sample before a decision is allowed.
+E.2 Example campaign set
+The campaigns below are examples to show the format. Replace them with the five strategies from your strategy slides.
+Campaign
+Critical variable and biggest risk
+Leading indicator
+Scale if
+Change if
+Stop if
+Warm network (alumni and referrals)
+Number of warm introductions. Risk: introductions dry up.
+Introduction to conversation rate
+50% or more
+30% to 50%
+Below 20% after 15 introductions
+Category-targeted outreach (for example consumer apps, edtech, fintech)
+Message fit to category. Risk: low reply rate.
+Contact to conversation rate
+30% or more
+17.5% to 30%
+Below 17.5% after 100 contacts
+Tiered packages with early-bird deadline
+Offer clarity. Risk: discounting lowers deal size.
+Proposal to signed within 14 days
+30% or more
+17.5% to 30%
+Below 17.5% after 30 proposals
+Local brand in-kind and cash hybrid
+Share of value paid in cash. Risk: cash dilution.
+Cash share of signed value
+75% or more
+60% to 75%
+Below 60% across 10 deals
+Anchor title sponsor bundle
+Anchor proposals reaching decision makers. Risk: concentration and long cycle.
+Anchor proposals sent and meetings held
+3 or more anchor meetings by week 4
+1 to 2 meetings by week 4
+No meetings by week 5
+The percentages follow the 120% and 70% of plan rule in Section 8 applied to the illustrative plan rates. Adjust them once your own plan rates are set.
+E.3 Decision rule reminders
+• Do not judge a campaign before its minimum sample is reached.
+• Change only one variable at a time.
+• When a campaign is stopped, its owners, hours and unspent budget are reassigned within the same week, and the reassignment is logged as a task.
+• Overlap matters: if two campaigns approach the same sponsor, credit the deal to the campaign that logged the first conversation, and flag the overlap so the same sponsor is not contacted twice.
+Appendix F: Data model and validation rules
+The dashboard, task tracker and AI copilot all read from the same records. Keeping the fields below consistent is what makes analytics update reliably after every change.
+F.1 Records and key fields
+Record
+Key fields
+Sponsor
+Sponsor ID, name, category, city, size band, contact name, source (campaign), selection score, status
+Deal
+Deal ID, sponsor ID, campaign ID, owner, stage, quoted amount, committed amount, package tier, cash share and in-kind share, expected payment date, status, lost reason
+Interaction
+Interaction ID, deal ID, date, type (email, call, meeting), summary, next action
+Payment
+Payment ID, deal ID, amount, date received, reference, verified by
+Campaign
+Campaign ID, name, hypothesis, segment, owner, budget, start date, end date, status, decision (Scale, Change, Stop)
+Spend
+Spend ID, campaign ID, amount, date, category, note
+Task
+Task ID, title, linked deal or campaign, owner, priority, status, deadline, created by (person or copilot), confirmed by
+Target
+Scenario (base or stretch), cash target, festival date, weekly plan values
+F.2 Validation rules
+• A deal cannot move to Signed without a committed amount and a document or email reference.
+• A deal cannot move to Paid unless payments received equal the committed amount, and every payment needs a reference and a verifier.
+• Dates must be in order: first conversation, then proposal, then signing, then payment.
+• Every open deal needs a next action with an owner and a deadline.
+• Lost deals require a reason code and stay in the data. Deletion is not allowed.
+• Every spend entry is linked to a campaign.
+• Cash share and in-kind share must add up to 100% of committed amount. Only the cash share counts toward the cash target.
+• Every task needs an owner and a deadline.
+F.3 Update behaviour
+When any record changes, these are recalculated immediately: funnel counts, conversion rates, weighted pipeline, projected collectible cash, gap to target, campaign flags, task metrics and data-quality metrics. Changes are written to the database so they persist after refresh. The original provided dataset is kept as a separate read-only baseline.
+Appendix G: From insight to action
+G.1 Action template
+Every decision in the weekly review is written as an action using this structure:
+Field
+Example
+Trigger
+Proposal to signed conversion is 14% against a 25% plan, Red
+Diagnosis
+Most stalled proposals are above ₹1.5 lakh and have no follow-up in 8 days
+Action
+Offer a lower entry tier and run a 3-day follow-up on all stalled proposals
+Owner
+Named outreach member
+Deadline
+Within 3 days
+Success metric
+Win rate back above 20% within two weeks
+Review date
+Next weekly review
+G.2 Task priorities
+Priority
+Meaning
+Complete within
+P1
+Direct cash risk or Red metric
+48 hours
+P2
+Improves a bottleneck or an Amber metric
+1 week
+P3
+Hygiene, preparation or learning
+2 weeks
+G.3 Task statuses
+Not started, In progress, Blocked (with a reason), Done, Cancelled. A Blocked task needs a named person who can unblock it and is reviewed in the next weekly meeting.
+G.4 Copilot-created tasks
+When the AI copilot proposes tasks, it shows the title, linked record, owner, priority and deadline. The Lead reviews and either confirms, edits or rejects each one. A task is created and marked as created by the copilot only after confirmation, and it appears in the Tasks view and the analytics straight away.
+Appendix H: Weekly review agenda and report
+H.1 Thirty-minute agenda
+Time
+Item
+Lead
+0 to 3 min
+Headline: cash, signed value, projection, gap, days left
+Lead
+3 to 8 min
+Funnel and bottleneck stage
+Lead
+8 to 15 min
+Campaign flags and Scale, Change, Stop decisions
+Lead and owners
+15 to 20 min
+Collections: unpaid signed deals and overdue payments
+Finance Lead
+20 to 26 min
+Action items: create, reassign, close
+Lead
+26 to 30 min
+Risks, data quality issues and next week's priorities
+Data Owner
+H.2 One-page weekly report template
+1.  Week number and days to festival
+2.  Cash collected, signed value, projected collectible cash, gap to base and stretch
+3.  Funnel counts and conversion rates against plan, with Red and Amber items
+4.  Campaign decisions this week (Scale, Change, Stop) with one-line reasons
+5.  Collections: amount overdue, oldest unpaid deal, escalations
+6.  Actions created, completed and overdue
+7.  Top three risks and what is being done about each
+8.  Assumptions changed this week and why
+Appendix I: AI copilot test pack
+Use these tests before the demo, and again whenever the data or logic changes. The copilot must answer from live data, show its working, and admit when the data cannot answer.
+Test type
+Example question
+Expected behaviour
+Lookup
+How much cash have we collected so far?
+States the current figure from the data with the as-of time
+Calculation
+What is the proposal to signed conversion for the alumni campaign?
+Gives the formula, the two counts and the result
+Comparison
+Which campaign has the lowest cost per ₹1 collected?
+Ranks campaigns with the figures, notes small samples
+Diagnosis
+Why did projected cash fall this week?
+Identifies the changed deals or probabilities and quantifies each
+Recommendation
+What should we scale or stop?
+Applies the thresholds, cites metrics and sample sizes
+Follow-up
+Which deals are driving that?
+Uses the previous answer's context and lists the deals
+Action
+Create tasks for the overdue payments
+Proposes tasks, waits for confirmation, then creates them
+What-if
+If the win rate rises to 30%, what happens to the projection?
+Recalculates with the stated assumption and labels it as a scenario
+Changed data
+After marking two deals Lost, what is the gap now?
+Reflects the updated database, not a cached answer
+Unanswerable
+What is the sponsor's decision-maker's phone number?
+Says the data does not contain it and does not invent one
+Missing evidence
+Will we hit the stretch target?
+Gives the projection range and states the assumptions and uncertainty rather than a promise
+Unfamiliar wording
+Where are we leaking the most rupees?
+Interprets the intent, finds the weakest stage and quantifies the loss
+I.1 Changed-data test procedure
+1.  Note the current projection and the copilot's answer to a fixed question.
+2.  Change one input (for example mark a large deal as Lost, or add a payment).
+3.  Confirm the dashboard numbers update.
+4.  Ask the same question again and confirm the copilot's answer reflects the change.
+5.  Restore the data from the baseline copy if the change was only a test.
+Appendix J: Risk register
+Risk
+Early signal
+Mitigation
+Owner
+Signed deals do not convert to cash
+Average days to collect above 21 or overdue receivables rising
+Invoice within 3 days, partial advance clause, escalate at day 21
+Finance Lead
+Over-reliance on one large sponsor
+Deal concentration above 30%
+Build mid-size deals in parallel, set a fallback package
+Lead
+Low response from cold outreach
+Contact to conversation below 17.5% after 100 contacts
+Change pitch or segment, shift effort to warm channels
+Lead
+Team capacity shortfall
+Overdue task share above 25% or owner load imbalance
+Reassign tasks, cut low-yield campaigns
+Lead
+Late signings cannot pay in time
+Signed value still rising after week 8
+Treat late deals as upside only, request advance payment
+Lead and Finance Lead
+Poor data quality distorts the forecast
+Evidence completeness below 85% or stale deals above 20%
+Weekly data check, block stage moves without evidence
+Data Owner
+Assumptions prove wrong
+Actual cohort conversion differs from plan by more than 30%
+Recalibrate probabilities and thresholds, log the change
+Lead

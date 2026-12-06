@@ -1,0 +1,6 @@
+{
+  "name": "RISA Sponsorship Growth Center",
+  "description": "Operational sponsorship pipeline, cash forecast, campaign experimentation, and AI decision copilot dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
